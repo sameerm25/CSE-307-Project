@@ -1,0 +1,18 @@
+# Example structures from the paper, used to check the travel-depth algorithm
+# against the depths the paper prints (Table 2, Figures 2-4 and 11).
+# Lines starting with # are ignored.  Columns separated by whitespace:
+#   pdb       PDB ID; the structure is data/structures/<pdb>.pdb
+#   ligand    residue name of the bound ligand, or "-" if none is used
+#   kind      what to measure (see code/experiments/validation.py):
+#               pocket  binding-site depth around the ligand
+#               tunnel  binding-site depth + deepest point of the tunnel
+#               dna     depth of the major and minor grooves
+#               rna     whole-surface depth + depth at the bound ion
+#   figure    the paper figure this structure appears in
+#   name      description (rest of the line)
+#
+# pdb  ligand  kind    figure  name
+1mk5   BTN     pocket  3       streptavidin with biotin
+1a0q   HEP     tunnel  4       Fab fragment with a tunnel through it
+1bna   -       dna     2       B-DNA dodecamer
+1fir   MG      rna     11      tRNA with a magnesium ion

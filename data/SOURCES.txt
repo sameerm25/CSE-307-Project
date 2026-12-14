@@ -1,0 +1,29 @@
+Where the data in this folder comes from
+========================================
+
+structures/          Unmodified PDB-format files, exactly as deposited in the
+                     Protein Data Bank (www.rcsb.org).
+  - 1mk5, 1a0q and the 557 dataset complexes: copied from the "holo4k"
+    collection of the public repository github.com/rdk/p2rank-datasets.
+  - 1bna: public copy in github.com/plotly/datasets.
+  - 1fir: public copy in github.com/NgocVuMinh/RNA-folding.
+  Any of them can be re-downloaded from the PDB with
+      python code/tools/fetch_structures.py <PDB ID>
+
+dataset.txt          PDB ID, ligand name and binding affinity of every complex.
+                     Taken from the PDBbind v2020 refined-set index file
+                     (INDEX_refined_data.2020, original source pdbbind.org.cn;
+                     a public copy is in github.com/jiaxianyan/MBP), keeping
+                     the entries whose structure is in holo4k.
+
+                     Why not the paper's PDBbind 2003 set: that release could
+                     not be obtained.  Why v2020 and not a newer version:
+                     v2020 is the last release that is free to download
+                     (later versions are behind the paid PDBbind+ service),
+                     and later releases add mostly post-2020 structures,
+                     whereas the paper used structures up to 2003.  Because
+                     holo4k contains mostly older structures, all but one of
+                     the 557 complexes were released in 2003 or earlier.
+
+validation_structures.txt   The paper's example structures and what to measure.
+paper_reference_values.txt  The numbers from the paper that the results are compared with.

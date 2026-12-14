@@ -1,0 +1,13 @@
+# pip alternative to environment.yml:
+#   python -m venv .venv
+#   source .venv/bin/activate          (Windows: .venv\Scripts\activate)
+#   pip install -r requirements.txt
+#
+# Tested with Python 3.13 and the versions noted on the right.
+numpy>=1.24              # tested 2.5.3
+scipy>=1.10              # tested 1.18.1
+scikit-image>=0.21       # tested 0.26.0
+biopython>=1.81          # tested 1.88
+matplotlib>=3.7          # tested 3.11.2
+pymol-open-source-whl    # optional: 3-D surface pictures; if it fails to install, the rest still runs
+pytest                   # optional

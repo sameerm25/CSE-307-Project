@@ -1,0 +1,15 @@
+# Conda environment for the travel depth reproduction.
+#   conda env create -f environment.yml
+#   conda activate traveldepth
+name: traveldepth
+channels:
+  - conda-forge
+dependencies:
+  - python>=3.10,<3.15
+  - numpy>=1.24
+  - scipy>=1.10
+  - scikit-image>=0.21
+  - biopython>=1.81
+  - matplotlib>=3.7
+  - pymol-open-source        # optional: only for the 3-D surface pictures
+  - pytest                   # optional: to run the tests with pytest

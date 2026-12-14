@@ -1,0 +1,40 @@
+# Numbers reported by Coleman & Sharp (2006) that the reproduction is compared with.
+# Format:   key = value   # where it is in the paper
+# Depths are in Angstrom.  Lines starting with # are ignored.
+
+# --- Table 2 and figure colour bars: the example structures --------------------
+1mk5.site_avg      = 8.5    # Table 2, streptavidin-biotin binding site, average
+1mk5.site_max      = 10.0   # Table 2, streptavidin-biotin binding site, maximum
+1mk5.surface_max   = 13.5   # Figure 3 colour bar, deepest point on the surface
+1a0q.site_avg      = 10.6   # Table 2, Fab tunnel binding site, average
+1a0q.site_max      = 18.0   # Table 2, Fab tunnel binding site, maximum
+1a0q.surface_max   = 23.0   # Table 2, deepest point of the tunnel
+1bna.major_max     = 10.0   # Table 2, B-DNA major groove, maximum
+1bna.minor_max     = 9.1    # Table 2, B-DNA minor groove, maximum
+1bna.major_avg     = 4.6    # Table 2, B-DNA major groove, average
+1bna.minor_avg     = 5.6    # Table 2, B-DNA minor groove, average
+1fir.surface_max   = 17.6   # Figure 11 colour bar, deepest point on the tRNA
+
+# --- Results section: the PDBbind analysis --------------------------------------
+dataset.listed             = 900    # PDBbind 2003 refined set
+dataset.excluded_enclosed  = 13     # ligands completely enclosed in cavities
+dataset.analysed           = 887
+perm.not_significant       = 48     # p > 0.05
+perm.significant           = 839    # p < 0.05
+perm.strictest             = 688    # no random draw as deep (p < 2e-7, 5,000,000 draws)
+perm.n_draws               = 5000000
+size.surface.slope         = 0.55   # Figure 8, average surface depth vs (heavy atoms)^(1/3)
+size.surface.intercept     = -2.72
+size.surface.r2            = 0.84
+size.site.slope            = 1.54   # Figure 8, binding-site depth vs (heavy atoms)^(1/3)
+size.site.intercept        = -8.13
+size.site.r2               = 0.47
+affinity.slope             = -0.39  # Figure 9, binding-site depth vs affinity, significant sites
+affinity.intercept         = 16.5
+affinity.r2                = 0.0199
+affinity.n                 = 688
+affinity.r.buried_lt_500   = 0.23   # Figure 9 insets: correlation for ligands burying little area
+affinity.r.buried_lt_400   = 0.34
+affinity.r.buried_lt_350   = 0.47
+straightline.frac_gt_5A    = 0.05   # fraction of surface points whose travel depth exceeds
+                                    # the straight-line depth by more than 5 A
